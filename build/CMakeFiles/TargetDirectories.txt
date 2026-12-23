@@ -1,0 +1,3 @@
+D:/SurfaceBloodLock/build/CMakeFiles/SurfaceBloodLock.dir
+D:/SurfaceBloodLock/build/CMakeFiles/ALL_BUILD.dir
+D:/SurfaceBloodLock/build/CMakeFiles/ZERO_CHECK.dir

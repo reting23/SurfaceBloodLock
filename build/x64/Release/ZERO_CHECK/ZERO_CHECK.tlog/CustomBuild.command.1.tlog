@@ -1,0 +1,10 @@
+^D:\SURFACEBLOODLOCK\BUILD\CMAKEFILES\73A6555531522CE1E8A94BE64DB253EB\GENERATE.STAMP.RULE
+setlocal
+C:\Users\CP220\AppData\Local\Programs\Python\Python315\Lib\site-packages\cmake\data\bin\cmake.exe -SD:/SurfaceBloodLock -BD:/SurfaceBloodLock/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file D:/SurfaceBloodLock/build/SurfaceBloodLock.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
